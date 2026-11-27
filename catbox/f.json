@@ -7,23 +7,28 @@
           "id": "agr101",
           "name": "Fundamentals of Agronomy",
           "code": "AGR-101 • 4 Credits",
-          "notes": [
-            { "id": "agr101_n1", "title": "Unit 1 — Agriculture Heritage & Scope of Agronomy", "size": "1.4 MB", "url": "https://files.catbox.moe/agr101_u1.pdf" },
-            { "id": "agr101_n2", "title": "Unit 2 — Tillage, Tilth, Seeds & Sowing Methods", "size": "2.1 MB", "url": "https://files.catbox.moe/agr101_u2.pdf" }
-          ],
-          "books": [
-            { "id": "agr101_b1", "title": "Principles of Agronomy — T. Yellamanda Reddy & G.H.S. Reddi", "size": "14.2 MB", "url": "https://files.catbox.moe/reddy_agronomy.pdf" }
-          ]
+          "notes": [],
+          "books": []
         },
         {
           "id": "ssc101",
           "name": "Fundamentals of Soil Science",
           "code": "SSC-101 • 3 Credits",
           "notes": [
-            { "id": "ssc101_n1", "title": "Soil Genesis, Rocks, Minerals & Weathering", "size": "1.9 MB", "url": "https://files.catbox.moe/ssc101_u1.pdf" }
+            {
+              "id": "ssc101_n1",
+              "title": "Soil Genesis, Rocks, Minerals & Weathering",
+              "size": "1.9 MB",
+              "url": "https://files.catbox.moe/ssc101_u1.pdf"
+            }
           ],
           "books": [
-            { "id": "ssc101_b1", "title": "Introductory Soil Science — Dilip Kumar Das", "size": "18.6 MB", "url": "https://files.catbox.moe/dk_das_soil.pdf" }
+            {
+              "id": "ssc101_b1",
+              "title": "Introductory Soil Science — Dilip Kumar Das",
+              "size": "18.6 MB",
+              "url": "https://files.catbox.moe/dk_das_soil.pdf"
+            }
           ]
         },
         {
@@ -31,10 +36,20 @@
           "name": "Fundamentals of Horticulture",
           "code": "HRT-101 • 2 Credits",
           "notes": [
-            { "id": "hrt101_n1", "title": "Plant Propagation, Grafting & Budding Techniques", "size": "2.4 MB", "url": "https://files.catbox.moe/hrt101_u1.pdf" }
+            {
+              "id": "hrt101_n1",
+              "title": "Plant Propagation, Grafting & Budding Techniques",
+              "size": "2.4 MB",
+              "url": "https://files.catbox.moe/hrt101_u1.pdf"
+            }
           ],
           "books": [
-            { "id": "hrt101_b1", "title": "Basic Horticulture — Jitendra Singh", "size": "11.0 MB", "url": "https://files.catbox.moe/basic_horticulture.pdf" }
+            {
+              "id": "hrt101_b1",
+              "title": "Basic Horticulture — Jitendra Singh",
+              "size": "11.0 MB",
+              "url": "https://files.catbox.moe/basic_horticulture.pdf"
+            }
           ]
         },
         {
@@ -42,10 +57,20 @@
           "name": "Fundamentals of Genetics",
           "code": "GPB-101 • 3 Credits",
           "notes": [
-            { "id": "gpb101_n1", "title": "Mendelian Principles, Linkage & Crossing Over", "size": "1.6 MB", "url": "https://files.catbox.moe/gpb101_u1.pdf" }
+            {
+              "id": "gpb101_n1",
+              "title": "Mendelian Principles, Linkage & Crossing Over",
+              "size": "1.6 MB",
+              "url": "https://files.catbox.moe/gpb101_u1.pdf"
+            }
           ],
           "books": [
-            { "id": "gpb101_b1", "title": "Principles of Genetics — B.D. Singh", "size": "16.4 MB", "url": "https://files.catbox.moe/bd_singh_genetics.pdf" }
+            {
+              "id": "gpb101_b1",
+              "title": "Principles of Genetics — B.D. Singh",
+              "size": "16.4 MB",
+              "url": "https://files.catbox.moe/bd_singh_genetics.pdf"
+            }
           ]
         },
         {
@@ -93,10 +118,20 @@
           "name": "Fundamentals of Entomology",
           "code": "ENT-201 • 4 Credits",
           "notes": [
-            { "id": "ent201_n1", "title": "Insect Morphology, Antennae & Mouthparts", "size": "2.7 MB", "url": "https://files.catbox.moe/ent201_u1.pdf" }
+            {
+              "id": "ent201_n1",
+              "title": "Insect Morphology, Antennae & Mouthparts",
+              "size": "2.7 MB",
+              "url": "https://files.catbox.moe/ent201_u1.pdf"
+            }
           ],
           "books": [
-            { "id": "ent201_b1", "title": "A Textbook of Applied Entomology — K.P. Srivastava", "size": "15.1 MB", "url": "https://files.catbox.moe/kp_srivastava.pdf" }
+            {
+              "id": "ent201_b1",
+              "title": "A Textbook of Applied Entomology — K.P. Srivastava",
+              "size": "15.1 MB",
+              "url": "https://files.catbox.moe/kp_srivastava.pdf"
+            }
           ]
         },
         {
@@ -104,10 +139,20 @@
           "name": "Fundamentals of Plant Pathology",
           "code": "PAT-201 • 4 Credits",
           "notes": [
-            { "id": "pat201_n1", "title": "Classification of Fungi, Bacteria & Plant Viruses", "size": "2.2 MB", "url": "https://files.catbox.moe/pat201_u1.pdf" }
+            {
+              "id": "pat201_n1",
+              "title": "Classification of Fungi, Bacteria & Plant Viruses",
+              "size": "2.2 MB",
+              "url": "https://files.catbox.moe/pat201_u1.pdf"
+            }
           ],
           "books": [
-            { "id": "pat201_b1", "title": "Plant Pathology — George N. Agrios", "size": "22.0 MB", "url": "https://files.catbox.moe/agrios_pathology.pdf" }
+            {
+              "id": "pat201_b1",
+              "title": "Plant Pathology — George N. Agrios",
+              "size": "22.0 MB",
+              "url": "https://files.catbox.moe/agrios_pathology.pdf"
+            }
           ]
         },
         {
@@ -162,7 +207,12 @@
           "name": "Crop Production Technology – I (Kharif Crops)",
           "code": "AGR-301 • 2 Credits",
           "notes": [
-            { "id": "agr301_n1", "title": "Rice, Maize, Sorghum & Pearl Millet Cultivation", "size": "3.1 MB", "url": "https://files.catbox.moe/agr301_u1.pdf" }
+            {
+              "id": "agr301_n1",
+              "title": "Rice, Maize, Sorghum & Pearl Millet Cultivation",
+              "size": "3.1 MB",
+              "url": "https://files.catbox.moe/agr301_u1.pdf"
+            }
           ],
           "books": []
         },
