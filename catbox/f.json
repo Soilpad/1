@@ -53,27 +53,6 @@
           ]
         },
         {
-          "id": "gpb101",
-          "name": "Fundamentals of Genetics",
-          "code": "GPB-101 • 3 Credits",
-          "notes": [
-            {
-              "id": "gpb101_n1",
-              "title": "Mendelian Principles, Linkage & Crossing Over",
-              "size": "1.6 MB",
-              "url": "https://files.catbox.moe/gpb101_u1.pdf"
-            }
-          ],
-          "books": [
-            {
-              "id": "gpb101_b1",
-              "title": "Principles of Genetics — B.D. Singh",
-              "size": "16.4 MB",
-              "url": "https://files.catbox.moe/bd_singh_genetics.pdf"
-            }
-          ]
-        },
-        {
           "id": "ext101",
           "name": "Rural Sociology & Educational Psychology",
           "code": "AGEXT-111 • 2 Credits",
