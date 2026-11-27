@@ -1,0 +1,463 @@
+{
+  "semesters": {
+    "Semester 1": {
+      "syllabus": "https://files.catbox.moe/sem1_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "agr101",
+          "name": "Fundamentals of Agronomy",
+          "code": "AGR-101 • 4 Credits",
+          "notes": [
+            { "id": "agr101_n1", "title": "Unit 1 — Agriculture Heritage & Scope of Agronomy", "size": "1.4 MB", "url": "https://files.catbox.moe/agr101_u1.pdf" },
+            { "id": "agr101_n2", "title": "Unit 2 — Tillage, Tilth, Seeds & Sowing Methods", "size": "2.1 MB", "url": "https://files.catbox.moe/agr101_u2.pdf" }
+          ],
+          "books": [
+            { "id": "agr101_b1", "title": "Principles of Agronomy — T. Yellamanda Reddy & G.H.S. Reddi", "size": "14.2 MB", "url": "https://files.catbox.moe/reddy_agronomy.pdf" }
+          ]
+        },
+        {
+          "id": "ssc101",
+          "name": "Fundamentals of Soil Science",
+          "code": "SSC-101 • 3 Credits",
+          "notes": [
+            { "id": "ssc101_n1", "title": "Soil Genesis, Rocks, Minerals & Weathering", "size": "1.9 MB", "url": "https://files.catbox.moe/ssc101_u1.pdf" }
+          ],
+          "books": [
+            { "id": "ssc101_b1", "title": "Introductory Soil Science — Dilip Kumar Das", "size": "18.6 MB", "url": "https://files.catbox.moe/dk_das_soil.pdf" }
+          ]
+        },
+        {
+          "id": "hrt101",
+          "name": "Fundamentals of Horticulture",
+          "code": "HRT-101 • 2 Credits",
+          "notes": [
+            { "id": "hrt101_n1", "title": "Plant Propagation, Grafting & Budding Techniques", "size": "2.4 MB", "url": "https://files.catbox.moe/hrt101_u1.pdf" }
+          ],
+          "books": [
+            { "id": "hrt101_b1", "title": "Basic Horticulture — Jitendra Singh", "size": "11.0 MB", "url": "https://files.catbox.moe/basic_horticulture.pdf" }
+          ]
+        },
+        {
+          "id": "gpb101",
+          "name": "Fundamentals of Genetics",
+          "code": "GPB-101 • 3 Credits",
+          "notes": [
+            { "id": "gpb101_n1", "title": "Mendelian Principles, Linkage & Crossing Over", "size": "1.6 MB", "url": "https://files.catbox.moe/gpb101_u1.pdf" }
+          ],
+          "books": [
+            { "id": "gpb101_b1", "title": "Principles of Genetics — B.D. Singh", "size": "16.4 MB", "url": "https://files.catbox.moe/bd_singh_genetics.pdf" }
+          ]
+        },
+        {
+          "id": "ext101",
+          "name": "Rural Sociology & Educational Psychology",
+          "code": "EXT-101 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "bio101",
+          "name": "Fundamentals of Plant Biochemistry & Biotechnology",
+          "code": "BIO-101 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "for101",
+          "name": "Introduction to Forestry",
+          "code": "FOR-101 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "eng101",
+          "name": "Comprehension & Communication Skills in English",
+          "code": "ENG-101 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ahv101",
+          "name": "Agricultural Heritage",
+          "code": "AHV-101 • 1 Credit",
+          "notes": [],
+          "books": []
+        }
+      ]
+    },
+    "Semester 2": {
+      "syllabus": "https://files.catbox.moe/sem2_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "ent201",
+          "name": "Fundamentals of Entomology",
+          "code": "ENT-201 • 4 Credits",
+          "notes": [
+            { "id": "ent201_n1", "title": "Insect Morphology, Antennae & Mouthparts", "size": "2.7 MB", "url": "https://files.catbox.moe/ent201_u1.pdf" }
+          ],
+          "books": [
+            { "id": "ent201_b1", "title": "A Textbook of Applied Entomology — K.P. Srivastava", "size": "15.1 MB", "url": "https://files.catbox.moe/kp_srivastava.pdf" }
+          ]
+        },
+        {
+          "id": "pat201",
+          "name": "Fundamentals of Plant Pathology",
+          "code": "PAT-201 • 4 Credits",
+          "notes": [
+            { "id": "pat201_n1", "title": "Classification of Fungi, Bacteria & Plant Viruses", "size": "2.2 MB", "url": "https://files.catbox.moe/pat201_u1.pdf" }
+          ],
+          "books": [
+            { "id": "pat201_b1", "title": "Plant Pathology — George N. Agrios", "size": "22.0 MB", "url": "https://files.catbox.moe/agrios_pathology.pdf" }
+          ]
+        },
+        {
+          "id": "cph201",
+          "name": "Fundamentals of Crop Physiology",
+          "code": "CPH-201 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aec201",
+          "name": "Fundamentals of Agricultural Economics",
+          "code": "AEC-201 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ext201",
+          "name": "Fundamentals of Agricultural Extension Education",
+          "code": "EXT-201 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aen201",
+          "name": "Soil and Water Conservation Engineering",
+          "code": "AEN-201 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "amb201",
+          "name": "Agricultural Microbiology",
+          "code": "AMB-201 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ext202",
+          "name": "Communication Skills and Personality Development",
+          "code": "EXT-202 • 2 Credits",
+          "notes": [],
+          "books": []
+        }
+      ]
+    },
+    "Semester 3": {
+      "syllabus": "https://files.catbox.moe/sem3_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "agr301",
+          "name": "Crop Production Technology – I (Kharif Crops)",
+          "code": "AGR-301 • 2 Credits",
+          "notes": [
+            { "id": "agr301_n1", "title": "Rice, Maize, Sorghum & Pearl Millet Cultivation", "size": "3.1 MB", "url": "https://files.catbox.moe/agr301_u1.pdf" }
+          ],
+          "books": []
+        },
+        {
+          "id": "gpb301",
+          "name": "Fundamentals of Plant Breeding",
+          "code": "GPB-301 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aec301",
+          "name": "Agricultural Finance and Cooperation",
+          "code": "AEC-301 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "agt301",
+          "name": "Agri-Informatics",
+          "code": "AGT-301 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aen301",
+          "name": "Farm Machinery and Power",
+          "code": "AEN-301 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "hrt301",
+          "name": "Production Technology for Vegetables and Spices",
+          "code": "HRT-301 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "env301",
+          "name": "Environmental Studies and Disaster Management",
+          "code": "ENV-301 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "sta301",
+          "name": "Statistical Methods",
+          "code": "STA-301 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "lpm301",
+          "name": "Livestock and Poultry Management",
+          "code": "LPM-301 • 4 Credits",
+          "notes": [],
+          "books": []
+        }
+      ]
+    },
+    "Semester 4": {
+      "syllabus": "https://files.catbox.moe/sem4_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "agr401",
+          "name": "Crop Production Technology – II (Rabi Crops)",
+          "code": "AGR-401 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "hrt401",
+          "name": "Production Technology for Ornamental Crops, MAP and Landscaping",
+          "code": "HRT-401 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aen401",
+          "name": "Renewable Energy and Green Technology",
+          "code": "AEN-401 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ssc401",
+          "name": "Problematic Soils and their Management",
+          "code": "SSC-401 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "hrt402",
+          "name": "Production Technology for Fruit and Plantation Crops",
+          "code": "HRT-402 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "sst401",
+          "name": "Principles of Seed Technology",
+          "code": "SST-401 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "agr402",
+          "name": "Farming System & Sustainable Agriculture",
+          "code": "AGR-402 • 1 Credit",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aec401",
+          "name": "Agricultural Marketing Trade & Prices",
+          "code": "AEC-401 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "agt401",
+          "name": "Introductory Agro-meteorology & Climate Change",
+          "code": "AGT-401 • 2 Credits",
+          "notes": [],
+          "books": []
+        }
+      ]
+    },
+    "Semester 5": {
+      "syllabus": "https://files.catbox.moe/sem5_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "pat501",
+          "name": "Principles of Integrated Pest and Disease Management",
+          "code": "PAT-501 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ssc501",
+          "name": "Manures, Fertilizers and Soil Fertility Management",
+          "code": "SSC-501 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ent501",
+          "name": "Pests of Crops and Stored Grain and their Management",
+          "code": "ENT-501 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "pat502",
+          "name": "Diseases of Field and Horticultural Crops & Management – I",
+          "code": "PAT-502 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "gpb501",
+          "name": "Crop Improvement – I (Kharif Crops)",
+          "code": "GPB-501 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ext501",
+          "name": "Entrepreneurship Development and Business Communication",
+          "code": "EXT-501 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "agr501",
+          "name": "Geoinformatics and Nano-technology and Precision Farming",
+          "code": "AGR-501 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "agr502",
+          "name": "Practical Crop Production – I (Kharif Crops)",
+          "code": "AGR-502 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ipr501",
+          "name": "Intellectual Property Rights",
+          "code": "IPR-501 • 1 Credit",
+          "notes": [],
+          "books": []
+        }
+      ]
+    },
+    "Semester 6": {
+      "syllabus": "https://files.catbox.moe/sem6_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "agr601",
+          "name": "Rainfed Agriculture & Watershed Management",
+          "code": "AGR-601 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aen601",
+          "name": "Protected Cultivation and Secondary Agriculture",
+          "code": "AEN-601 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "pat601",
+          "name": "Diseases of Field and Horticultural Crops & Management – II",
+          "code": "PAT-601 • 3 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "hrt601",
+          "name": "Post-harvest Management and Value Addition of Fruits & Vegetables",
+          "code": "HRT-601 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ent601",
+          "name": "Management of Beneficial Insects",
+          "code": "ENT-601 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "gpb601",
+          "name": "Crop Improvement – II (Rabi Crops)",
+          "code": "GPB-601 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "agr602",
+          "name": "Practical Crop Production – II (Rabi Crops)",
+          "code": "AGR-602 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "agr603",
+          "name": "Principles of Organic Farming",
+          "code": "AGR-603 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "aec601",
+          "name": "Farm Management, Production & Resource Economics",
+          "code": "AEC-601 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "fsn601",
+          "name": "Principles of Food Science and Nutrition",
+          "code": "FSN-601 • 2 Credits",
+          "notes": [],
+          "books": []
+        }
+      ]
+    },
+    "Semester 7": {
+      "syllabus": "https://files.catbox.moe/sem7_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "rawe701",
+          "name": "Rural Agricultural Work Experience (RAWE) & AIA",
+          "code": "RAWE-701 • 20 Credits",
+          "notes": [],
+          "books": []
+        }
+      ]
+    },
+    "Semester 8": {
+      "syllabus": "https://files.catbox.moe/sem8_syllabus.pdf",
+      "subjects": [
+        {
+          "id": "elp801",
+          "name": "Experiential Learning Programme (ELP) / Hands-on Training",
+          "code": "ELP-801 • 20 Credits",
+          "notes": [],
+          "books": []
+        }
+      ]
+    }
+  }
+}
