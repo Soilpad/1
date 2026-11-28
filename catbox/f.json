@@ -399,7 +399,14 @@
           "name": "Fundamentals of Crop Physiology",
           "code": "PPHYS-311 • 3 Credits",
           "notes": [],
-          "books": []
+          "books": [
+            {
+              "id": "res_1795841095218",
+              "title": "Fundamentals of Crop Physiology",
+              "size": "114.9MB",
+              "url": "https://files.catbox.moe/an8oy9.pdf"
+            }
+          ]
         }
       ]
     },
