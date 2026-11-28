@@ -1,40 +1,69 @@
 {
   "semesters": {
     "Semester 1": {
+      "credits": "21(11+10)+1**",
       "syllabus": "https://files.catbox.moe/dyx1r2.pdf",
       "subjects": [
         {
-          "id": "agr101",
-          "name": "Fundamentals of Agronomy",
-          "code": "AGRON-111 • 3 Credits",
+          "id": "DIKSHA-111",
+          "name": "Deeksharambh (Induction cum Foundation Course)",
+          "code": "DIKSHA-111 • 1 Week Non-Gradial",
           "notes": [],
           "books": []
         },
         {
-          "id": "ssc101",
-          "name": "Fundamentals of Soil Science",
-          "code": "SSAC-111 • 3 Credits",
-          "notes": [
-            {
-              "id": "ssc101_n1",
-              "title": "Soil Genesis, Rocks, Minerals & Weathering",
-              "size": "1.9 MB",
-              "url": "https://files.catbox.moe/ssc101_u1.pdf"
-            }
-          ],
+          "id": "LPM-111",
+          "name": "Poultry Production Technology*",
+          "code": "LPM-111 • 2(0+2) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "PPATH-111",
+          "name": "Mushroom Production Technology*",
+          "code": "PPATH-111 • 2(0+2) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGEXT-111",
+          "name": "Rural Sociology & Educational Psychology",
+          "code": "AGEXT-111 • 2(2+0) Credits",
+          "notes": [],
           "books": [
             {
-              "id": "ssc101_b1",
-              "title": "Introductory Soil Science — Dilip Kumar Das",
-              "size": "18.6 MB",
-              "url": "https://files.catbox.moe/dk_das_soil.pdf"
+              "id": "res_1795839944364",
+              "title": "Educational Psychology (Hindi)",
+              "size": "23.4MB",
+              "url": "https://files.catbox.moe/fgtuth.pdf"
             }
           ]
         },
         {
-          "id": "hrt101",
+          "id": "AGEXT-112",
+          "name": "Communication Skills",
+          "code": "AGEXT-112 • 2(1+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-111",
+          "name": "Fundamentals of Agronomy",
+          "code": "AGRON-111 • 3(2+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-112",
+          "name": "Farming Based Livelihood System",
+          "code": "AGRON-112 • 3(2+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "HORT-111",
           "name": "Fundamentals of Horticulture",
-          "code": "HORT-111 • 3 Credits",
+          "code": "HORT-111 • 3(2+1) Credits",
           "notes": [
             {
               "id": "hrt101_n1",
@@ -53,77 +82,64 @@
           ]
         },
         {
-          "id": "ext101",
-          "name": "Rural Sociology & Educational Psychology",
-          "code": "AGEXT-111 • 2 Credits",
-          "notes": [],
+          "id": "SSAC-111",
+          "name": "Fundamentals of Soil Science",
+          "code": "SSAC-111 • 3(2+1) Credits",
+          "notes": [
+            {
+              "id": "ssc101_n1",
+              "title": "Soil Genesis, Rocks, Minerals & Weathering",
+              "size": "1.9 MB",
+              "url": "https://files.catbox.moe/ssc101_u1.pdf"
+            }
+          ],
           "books": [
             {
-              "id": "res_1795839944364",
-              "title": "Educational Psychology (Hindi)",
-              "size": "23.4MB",
-              "url": "https://files.catbox.moe/fgtuth.pdf"
+              "id": "ssc101_b1",
+              "title": "Introductory Soil Science — Dilip Kumar Das",
+              "size": "18.6 MB",
+              "url": "https://files.catbox.moe/dk_das_soil.pdf"
             }
           ]
         },
         {
-          "id": "eng101",
-          "name": "Communication Skills",
-          "code": "AGEXT-112 • 2 Credits",
+          "id": "NCC-NSS-PHED-1",
+          "name": "NSS/NCC/Physical Education & Yoga Practices",
+          "code": "NCC-I / NSS-I / PHED-I • 1(0+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "sub_1795802902333",
-          "name": "Poultry Production Technology*",
-          "code": "LPM-111 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "sub_1795802957793",
-          "name": "Mushroom Production Technology*",
-          "code": "PPATH-111 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "sub_1795803172961",
-          "name": "Farming Based Livelihood System",
-          "code": "AGRON-112 • 3 Credits",
+          "id": "MATH-BIO-111",
+          "name": "Introductory Mathematics / Introductory Biology**",
+          "code": "MATH-111 / BIO-111 • 1(1+0) Credits",
           "notes": [],
           "books": []
         }
       ]
     },
     "Semester 2": {
+      "credits": "21(10+11)",
       "syllabus": "https://files.catbox.moe/my9jp6.pdf",
       "subjects": [
         {
-          "id": "ent201",
-          "name": "Fundamentals of Entomology",
-          "code": "ENT-201 • 4 Credits",
-          "notes": [
-            {
-              "id": "ent201_n1",
-              "title": "Insect Morphology, Antennae & Mouthparts",
-              "size": "2.7 MB",
-              "url": "https://files.catbox.moe/ent201_u1.pdf"
-            }
-          ],
-          "books": [
-            {
-              "id": "ent201_b1",
-              "title": "A Textbook of Applied Entomology — K.P. Srivastava",
-              "size": "15.1 MB",
-              "url": "https://files.catbox.moe/kp_srivastava.pdf"
-            }
-          ]
+          "id": "HORT-121",
+          "name": "Post Harvest Processing Technology*",
+          "code": "HORT-121 • 2(0+2) Credits",
+          "notes": [],
+          "books": []
         },
         {
-          "id": "pat201",
+          "id": "PPATH-121",
+          "name": "Production Technology of Bio-Agent*",
+          "code": "PPATH-121 • 2(0+2) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "PPATH-122",
           "name": "Fundamentals of Plant Pathology",
-          "code": "PAT-201 • 4 Credits",
+          "code": "PPATH-122 • 3(2+1) Credits",
           "notes": [
             {
               "id": "pat201_n1",
@@ -142,56 +158,92 @@
           ]
         },
         {
-          "id": "cph201",
-          "name": "Fundamentals of Crop Physiology",
-          "code": "CPH-201 • 2 Credits",
+          "id": "AGEXT-121",
+          "name": "Personality Development",
+          "code": "AGEXT-121 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "aec201",
-          "name": "Fundamentals of Agricultural Economics",
-          "code": "AEC-201 • 2 Credits",
+          "id": "ENTO-121",
+          "name": "Fundamentals of Entomology",
+          "code": "ENTO-121 • 3(2+1) Credits",
+          "notes": [
+            {
+              "id": "ent201_n1",
+              "title": "Insect Morphology, Antennae & Mouthparts",
+              "size": "2.7 MB",
+              "url": "https://files.catbox.moe/ent201_u1.pdf"
+            }
+          ],
+          "books": [
+            {
+              "id": "ent201_b1",
+              "title": "A Textbook of Applied Entomology — K.P. Srivastava",
+              "size": "15.1 MB",
+              "url": "https://files.catbox.moe/kp_srivastava.pdf"
+            }
+          ]
+        },
+        {
+          "id": "ESDM-121",
+          "name": "Environmental Studies & Disaster Management",
+          "code": "ESDM-121 • 3(2+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "ext201",
-          "name": "Fundamentals of Agricultural Extension Education",
-          "code": "EXT-201 • 3 Credits",
+          "id": "LPM-121",
+          "name": "Livestock and Poultry Management",
+          "code": "LPM-121 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "aen201",
-          "name": "Soil and Water Conservation Engineering",
-          "code": "AEN-201 • 2 Credits",
+          "id": "SSAC-121",
+          "name": "Soil Fertility Management",
+          "code": "SSAC-121 • 3(2+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "amb201",
-          "name": "Agricultural Microbiology",
-          "code": "AMB-201 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "ext202",
-          "name": "Communication Skills and Personality Development",
-          "code": "EXT-202 • 2 Credits",
+          "id": "NCC-NSS-PHED-2",
+          "name": "NSS/NCC/Physical Education & Yoga Practices",
+          "code": "NCC-II / NSS-II / PHED-II • 1(0+1) Credits",
           "notes": [],
           "books": []
         }
       ]
     },
     "Semester 3": {
+      "credits": "21(9+12)+1**",
       "syllabus": "https://files.catbox.moe/r9fw5p.pdf",
       "subjects": [
         {
-          "id": "agr301",
-          "name": "Crop Production Technology – I (Kharif Crops)",
-          "code": "AGR-301 • 2 Credits",
+          "id": "GPB-211",
+          "name": "Seed Production Technology*",
+          "code": "GPB-211 • 2(0+2) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "GPB-212",
+          "name": "Principles of Genetics",
+          "code": "GPB-212 • 3(2+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGEXT-211",
+          "name": "Fundamentals of Extension Education",
+          "code": "AGEXT-211 • 2(1+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-211",
+          "name": "Crop Production Technology-I (Kharif crops)",
+          "code": "AGRON-211 • 3(1+2) Credits",
           "notes": [
             {
               "id": "agr301_n1",
@@ -203,65 +255,23 @@
           "books": []
         },
         {
-          "id": "gpb301",
-          "name": "Fundamentals of Plant Breeding",
-          "code": "GPB-301 • 3 Credits",
+          "id": "AGRON-212",
+          "name": "Principles and Practices of Natural Farming",
+          "code": "AGRON-212 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "aec301",
-          "name": "Agricultural Finance and Cooperation",
-          "code": "AEC-301 • 3 Credits",
+          "id": "AGINFO-211",
+          "name": "Agriculture Informatics and Artificial Intelligence",
+          "code": "AGINFO-211 • 3(2+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "agt301",
-          "name": "Agri-Informatics",
-          "code": "AGT-301 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "aen301",
-          "name": "Farm Machinery and Power",
-          "code": "AEN-301 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "hrt301",
-          "name": "Production Technology for Vegetables and Spices",
-          "code": "HRT-301 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "env301",
-          "name": "Environmental Studies and Disaster Management",
-          "code": "ENV-301 • 3 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "sta301",
-          "name": "Statistical Methods",
-          "code": "STA-301 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "lpm301",
-          "name": "Livestock and Poultry Management",
-          "code": "LPM-301 • 4 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "sub_1795840583921",
-          "name": "Production Technology Of Fruit Crops & Plantation Crops",
-          "code": "HORT-211 • 3 Credits",
+          "id": "HORT-211",
+          "name": "Production Technology for Fruit and Plantation Crops",
+          "code": "HORT-211 • 2(1+1) Credits",
           "notes": [
             {
               "id": "res_1795840707805",
@@ -271,133 +281,170 @@
             }
           ],
           "books": []
+        },
+        {
+          "id": "PPATH-211",
+          "name": "Fundamentals of Nematology",
+          "code": "PPATH-211 • 2(1+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "PHED-211",
+          "name": "Physical Education, First Aid and Yoga Practices",
+          "code": "PHED-211 • 2(0+2) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "NCC-NSS-PHED-3",
+          "name": "NSS/NCC/Physical Education & Yoga Practices**",
+          "code": "NCC-III / NSS-III / PHED-III • 1(0+1) Credits",
+          "notes": [],
+          "books": []
         }
       ]
     },
     "Semester 4": {
+      "credits": "21(11+10)+1**",
       "syllabus": "https://files.catbox.moe/0arn0r.pdf",
       "subjects": [
         {
-          "id": "agr401",
-          "name": "Crop Production Technology – II (Rabi Crops)",
-          "code": "AGR-401 • 2 Credits",
+          "id": "SSAC-221",
+          "name": "Soil, Plant and Water Analysis*",
+          "code": "SSAC-221 • 2(0+2) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "hrt401",
-          "name": "Production Technology for Ornamental Crops, MAP and Landscaping",
-          "code": "HRT-401 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "aen401",
-          "name": "Renewable Energy and Green Technology",
-          "code": "AEN-401 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "ssc401",
+          "id": "SSAC-222",
           "name": "Problematic Soils and their Management",
-          "code": "SSC-401 • 2 Credits",
+          "code": "SSAC-222 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "hrt402",
-          "name": "Production Technology for Fruit and Plantation Crops",
-          "code": "HRT-402 • 2 Credits",
+          "id": "AECON-221",
+          "name": "Principles of Agricultural Economics and Farm Management",
+          "code": "AECON-221 • 2(2+0) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "sst401",
-          "name": "Principles of Seed Technology",
-          "code": "SST-401 • 3 Credits",
+          "id": "AGRON-221",
+          "name": "Crop Production Technology-II (Rabi crops)",
+          "code": "AGRON-221 • 3(1+2) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "agr402",
-          "name": "Farming System & Sustainable Agriculture",
-          "code": "AGR-402 • 1 Credit",
+          "id": "AGRON-222",
+          "name": "Water Management",
+          "code": "AGRON-222 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "aec401",
-          "name": "Agricultural Marketing Trade & Prices",
-          "code": "AEC-401 • 3 Credits",
+          "id": "AENGG-221",
+          "name": "Farm Machinery and Power",
+          "code": "AENGG-221 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "agt401",
-          "name": "Introductory Agro-meteorology & Climate Change",
-          "code": "AGT-401 • 2 Credits",
+          "id": "AGEXT-221",
+          "name": "Entrepreneurship Development and Business Communication",
+          "code": "AGEXT-221 • 3(2+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "GPB-221",
+          "name": "Basics of Plant Breeding",
+          "code": "GPB-221 • 3(2+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "HORT-221",
+          "name": "Production Technology for Vegetables and Spices",
+          "code": "HORT-221 • 2(1+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "NCC-NSS-PHED-4",
+          "name": "NSS/NCC/Physical Education & Yoga Practices**",
+          "code": "NCC-IV / NSS-IV / PHED-IV • 1(0+1) Credits",
           "notes": [],
           "books": []
         }
       ]
     },
     "Semester 5": {
+      "credits": "22(13+9)+2**",
       "syllabus": "https://files.catbox.moe/2y5p4v.pdf",
       "subjects": [
         {
-          "id": "pat501",
-          "name": "Principles of Integrated Pest and Disease Management",
-          "code": "PAT-501 • 3 Credits",
+          "id": "AECON-311",
+          "name": "Agricultural Marketing Trade",
+          "code": "AECON-311 • 3(2+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "ssc501",
-          "name": "Manures, Fertilizers and Soil Fertility Management",
-          "code": "SSC-501 • 3 Credits",
+          "id": "AGRON-311",
+          "name": "Introduction to Agro-meteorology",
+          "code": "AGRON-311 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "ent501",
-          "name": "Pests of Crops and Stored Grain and their Management",
-          "code": "ENT-501 • 3 Credits",
+          "id": "AGRON-312",
+          "name": "Weed Management",
+          "code": "AGRON-312 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "pat502",
-          "name": "Diseases of Field and Horticultural Crops & Management – I",
-          "code": "PAT-502 • 3 Credits",
+          "id": "ENTO-311",
+          "name": "Pests Management in Crops and Stored Grains",
+          "code": "ENTO-311 • 3(2+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "gpb501",
-          "name": "Crop Improvement – I (Kharif Crops)",
-          "code": "GPB-501 • 2 Credits",
+          "id": "AENGG-311",
+          "name": "Renewable Energy in Agriculture and Allied Sector",
+          "code": "AENGG-311 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "agr501",
-          "name": "Geoinformatics and Nano-technology and Precision Farming",
-          "code": "AGR-501 • 2 Credits",
+          "id": "GPB-311",
+          "name": "Crop Improvement (Kharif crops)-I",
+          "code": "GPB-311 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "agr502",
-          "name": "Practical Crop Production – I (Kharif Crops)",
-          "code": "AGR-502 • 2 Credits",
+          "id": "HORT-311",
+          "name": "Ornamental Crops, MAP and Landscaping",
+          "code": "HORT-311 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "sub_1795841050075",
+          "id": "PPATH-311",
+          "name": "Diseases of Field & Horticultural Crops and their Management",
+          "code": "PPATH-311 • 3(2+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "PPHYS-311",
           "name": "Fundamentals of Crop Physiology",
-          "code": "PPHYS-311 • 3 Credits",
+          "code": "PPHYS-311 • 3(2+1) Credits",
           "notes": [],
           "books": [
             {
@@ -407,107 +454,237 @@
               "url": "https://files.catbox.moe/an8oy9.pdf"
             }
           ]
+        },
+        {
+          "id": "ET-311",
+          "name": "Educational Tour**",
+          "code": "ET-311 • 2(0+2) Credits",
+          "notes": [],
+          "books": []
         }
       ]
     },
     "Semester 6": {
+      "credits": "21(12+9)",
       "syllabus": "https://files.catbox.moe/itvsgx.pdf",
       "subjects": [
         {
-          "id": "agr601",
-          "name": "Rainfed Agriculture & Watershed Management",
-          "code": "AGR-601 • 2 Credits",
+          "id": "AGRON-321",
+          "name": "Dryland Agriculture / Rainfed Agriculture and Watershed Management",
+          "code": "AGRON-321 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "aen601",
-          "name": "Protected Cultivation and Secondary Agriculture",
-          "code": "AEN-601 • 2 Credits",
+          "id": "AGRON-322",
+          "name": "Introductory Agro-forestry",
+          "code": "AGRON-322 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "pat601",
-          "name": "Diseases of Field and Horticultural Crops & Management – II",
-          "code": "PAT-601 • 3 Credits",
+          "id": "AECON-321",
+          "name": "Agricultural Finance and Co-Operation",
+          "code": "AECON-321 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "hrt601",
-          "name": "Post-harvest Management and Value Addition of Fruits & Vegetables",
-          "code": "HRT-601 • 2 Credits",
+          "id": "BIOCH-321",
+          "name": "Essentials of Plant Biochemistry",
+          "code": "BIOCH-321 • 3(2+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "ent601",
-          "name": "Management of Beneficial Insects",
-          "code": "ENT-601 • 2 Credits",
+          "id": "BT-321",
+          "name": "Fundamentals of Agriculture Biotechnology",
+          "code": "BT-321 • 3(2+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "gpb601",
-          "name": "Crop Improvement – II (Rabi Crops)",
-          "code": "GPB-601 • 2 Credits",
+          "id": "GPB-321",
+          "name": "Crop Improvement (Rabi crops)-II",
+          "code": "GPB-321 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "agr602",
-          "name": "Practical Crop Production – II (Rabi Crops)",
-          "code": "AGR-602 • 2 Credits",
+          "id": "GPB-322",
+          "name": "Fundamentals of Seed Science and Technology",
+          "code": "GPB-322 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "agr603",
-          "name": "Principles of Organic Farming",
-          "code": "AGR-603 • 2 Credits",
+          "id": "PPATH-321",
+          "name": "Agricultural Microbiology and Phyto-remediation",
+          "code": "PPATH-321 • 2(1+1) Credits",
           "notes": [],
           "books": []
         },
         {
-          "id": "aec601",
-          "name": "Farm Management, Production & Resource Economics",
-          "code": "AEC-601 • 2 Credits",
-          "notes": [],
-          "books": []
-        },
-        {
-          "id": "fsn601",
-          "name": "Principles of Food Science and Nutrition",
-          "code": "FSN-601 • 2 Credits",
+          "id": "STAT-321",
+          "name": "Basic and Applied Agri-Statistics",
+          "code": "STAT-321 • 3(2+1) Credits",
           "notes": [],
           "books": []
         }
       ]
     },
     "Semester 7": {
+      "credits": "20(15+5)",
       "syllabus": "https://files.catbox.moe/4whhd3.pdf",
       "subjects": [
         {
-          "id": "rawe701",
-          "name": "Rural Agricultural Work Experience (RAWE) & AIA",
-          "code": "RAWE-701 • 20 Credits",
+          "id": "AECON-411",
+          "name": "Agri-business Management**",
+          "code": "AECON-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-411",
+          "name": "Management of Natural Resources**",
+          "code": "AGRON-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-412",
+          "name": "System Simulation and Agro-advisory**",
+          "code": "AGRON-412 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-413",
+          "name": "Climate Resilient Agriculture**",
+          "code": "AGRON-413 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-414",
+          "name": "Geo-informatics and Remote Sensing, Precision Farming**",
+          "code": "AGRON-414 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGRON-415",
+          "name": "Principles and Practices of Organic Farming / Conservation Agriculture**",
+          "code": "AGRON-415 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AENGG-411",
+          "name": "Protected Cultivation**",
+          "code": "AENGG-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "AGEXT-411",
+          "name": "Agricultural Journalism**",
+          "code": "AGEXT-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "BT-411",
+          "name": "Biotechnology of Crop Improvement**",
+          "code": "BT-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ENTO-411",
+          "name": "Bio-pesticides & Bio-fertilizers**",
+          "code": "ENTO-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "ENTO-412",
+          "name": "Bio-formulation and Nano Formulation**",
+          "code": "ENTO-412 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "FSN-411",
+          "name": "Food Safety and Standards**",
+          "code": "FSN-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "FSN-412",
+          "name": "Food Science & Nutrition**",
+          "code": "FSN-412 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "GPB-411",
+          "name": "Commercial Plant Breeding**",
+          "code": "GPB-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "GPB-412",
+          "name": "Micro-propagation Technologies**",
+          "code": "GPB-412 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "GPB-413",
+          "name": "Commercial Seed Production**",
+          "code": "GPB-413 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "HORT-411",
+          "name": "Landscaping**",
+          "code": "HORT-411 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "HORT-412",
+          "name": "Hi-tech Horticulture**",
+          "code": "HORT-412 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "HORT-413",
+          "name": "Post-harvest Technology and Value Addition**",
+          "code": "HORT-413 • 4(3+1) Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "SSAC-411",
+          "name": "Vermicompost and Vermiculture**",
+          "code": "SSAC-411 • 4(3+1) Credits",
           "notes": [],
           "books": []
         }
       ]
     },
     "Semester 8": {
+      "credits": "20+2(NC)",
       "syllabus": "https://files.catbox.moe/h7hzkw.pdf",
       "subjects": [
         {
-          "id": "elp801",
-          "name": "Experiential Learning Programme (ELP) / Hands-on Training",
-          "code": "ELP-801 • 20 Credits",
-          "notes": [],
-          "books": []
-        }
-      ]
-    }
-  }
-}
+          "id": "READY-421",
+          "name": "General orientation & On campus training by different faculties*",
+          "code": "READY-421 • 1(NC) Credits",
+       
