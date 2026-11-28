@@ -57,7 +57,14 @@
           "name": "Rural Sociology & Educational Psychology",
           "code": "AGEXT-111 • 2 Credits",
           "notes": [],
-          "books": []
+          "books": [
+            {
+              "id": "res_1795839944364",
+              "title": "Educational Psychology",
+              "size": "23.4MB",
+              "url": "https://files.catbox.moe/fgtuth.pdf"
+            }
+          ]
         },
         {
           "id": "eng101",
