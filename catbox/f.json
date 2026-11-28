@@ -85,14 +85,7 @@
           "id": "SSAC-111",
           "name": "Fundamentals of Soil Science",
           "code": "SSAC-111 • 3(2+1) Credits",
-          "notes": [
-            {
-              "id": "ssc101_n1",
-              "title": "Soil Genesis, Rocks, Minerals & Weathering",
-              "size": "1.9 MB",
-              "url": "https://files.catbox.moe/ssc101_u1.pdf"
-            }
-          ],
+          "notes": [],
           "books": [
             {
               "id": "ssc101_b1",
