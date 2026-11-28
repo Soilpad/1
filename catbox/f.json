@@ -687,4 +687,45 @@
           "id": "READY-421",
           "name": "General orientation & On campus training by different faculties*",
           "code": "READY-421 • 1(NC) Credits",
-       
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "READY-422",
+          "name": "Village attachment Programme and In-situ interaction with farmers, at KVK/Research Station/NSP",
+          "code": "READY-422 • 8 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "READY-423",
+          "name": "Unit attachment in KVK/ Research Station/Univ./College Unit",
+          "code": "READY-423 • 4 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "READY-424",
+          "name": "Agro-Industrial Attachment",
+          "code": "READY-424 • 6 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "READY-425",
+          "name": "Plant Clinic (ENTO+PPATH+HORT+AGRON+SSAC)",
+          "code": "READY-425 • 2 Credits",
+          "notes": [],
+          "books": []
+        },
+        {
+          "id": "READY-426",
+          "name": "Project Report Preparation and Evaluation*",
+          "code": "READY-426 • 1(NC) Credits",
+          "notes": [],
+          "books": []
+        }
+      ]
+    }
+  }
+}
