@@ -262,7 +262,14 @@
           "id": "sub_1795840583921",
           "name": "Production Technology Of Fruit Crops & Plantation Crops",
           "code": "HORT-211 • 3 Credits",
-          "notes": [],
+          "notes": [
+            {
+              "id": "res_1795840707805",
+              "title": "Production Technology Of Fruit-crops (English)",
+              "size": "4.42MB",
+              "url": "https://files.catbox.moe/wsk1wd.pdf"
+            }
+          ],
           "books": []
         }
       ]
