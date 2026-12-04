@@ -64,7 +64,14 @@
           "id": "HORT-111",
           "name": "Fundamentals of Horticulture",
           "code": "HORT-111 • 3(2+1) Credits",
-          "notes": [],
+          "notes": [
+            {
+              "id": "res_1796356620195",
+              "title": "Horticulture printed notes",
+              "size": "4.9MB",
+              "url": "https://files.catbox.moe/v5kr7e.pdf"
+            }
+          ],
           "books": [
             {
               "id": "hrt101_b1",
