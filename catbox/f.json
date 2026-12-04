@@ -51,7 +51,14 @@
           "name": "Fundamentals of Agronomy",
           "code": "AGRON-111 • 3(2+1) Credits",
           "notes": [],
-          "books": []
+          "books": [
+            {
+              "id": "res_1796356690862",
+              "title": "Fundamental of agronomy English",
+              "size": "10.MB",
+              "url": "https://files.catbox.moe/1a9wp9.pdf"
+            }
+          ]
         },
         {
           "id": "AGRON-112",
