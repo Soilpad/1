@@ -114,7 +114,14 @@
           "name": "Introductory Mathematics / Introductory Biology**",
           "code": "MATH-111 / BIO-111 • 1(1+0) Credits",
           "notes": [],
-          "books": []
+          "books": [
+            {
+              "id": "res_1796357315331",
+              "title": "Mathematics",
+              "size": "",
+              "url": "https://files.catbox.moe/l4s1l3.pdf"
+            }
+          ]
         }
       ]
     },
