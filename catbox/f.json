@@ -64,14 +64,7 @@
           "id": "HORT-111",
           "name": "Fundamentals of Horticulture",
           "code": "HORT-111 • 3(2+1) Credits",
-          "notes": [
-            {
-              "id": "hrt101_n1",
-              "title": "Plant Propagation, Grafting & Budding Techniques",
-              "size": "2.4 MB",
-              "url": "https://files.catbox.moe/hrt101_u1.pdf"
-            }
-          ],
+          "notes": [],
           "books": [
             {
               "id": "hrt101_b1",
