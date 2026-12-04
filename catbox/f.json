@@ -403,7 +403,14 @@
           "id": "AGRON-312",
           "name": "Weed Management",
           "code": "AGRON-312 • 2(1+1) Credits",
-          "notes": [],
+          "notes": [
+            {
+              "id": "res_1796356832266",
+              "title": "IDENTIFICATION of weed",
+              "size": "",
+              "url": "https://files.catbox.moe/mu99u8.pdf"
+            }
+          ],
           "books": []
         },
         {
